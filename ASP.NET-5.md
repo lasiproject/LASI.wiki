@@ -10,7 +10,7 @@ Then execute:
 ```bash
 kvm list
 ```
-You should see:
+One of the lines should look like the following:
 ```bash
   *    1.0.0-beta2 CLR     amd64        C:\Users\Aluan\.kre\packages default
 ```
