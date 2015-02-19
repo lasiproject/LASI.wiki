@@ -4,7 +4,7 @@ Currently, a version of the LASI Web Client App is being developed to target the
 The default runtime may be set to x86 and or may be set to use the CoreCLR, neither of which will not work with LASI. 
 To ensure you have the correct defaults, execute the following from your command prompt / terminal:
 ```bash
-kvm upgrade -Amd64 -r CLR
+kvm upgrade -Amd64 -r CLR -p
 ```
 Then execute:
 ```bash
