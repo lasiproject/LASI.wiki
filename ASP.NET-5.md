@@ -7,3 +7,6 @@ Currently, a version of the LASI web application is being developed to target th
 5. Open a command window in the LASI.WebApp directory and run the following commands
     * ```npm install --only=dev```
     * ```jspm install```
+
+Optionally, as LASI uses SystemJS to run TypeScript directly in the browser during development, you may want to disable "Compile on Save" in Visual Studio -> Options -> Text Editor -> TypeScript -> Project
+The reason for this is that Visual Studio 2015 currently ignores some Project Specific TypeScript settings. 
