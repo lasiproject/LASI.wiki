@@ -1,16 +1,9 @@
-Currently, a version of the LASI Web Client App is being developed to target the new ASP.NET 5.0 runtime. To work on this Web Client install the K runtime as described here: 
-[https://github.com/aspnet/Home/wiki/version-manager](https://github.com/aspnet/Home/wiki/version-manager)
+Currently, a version of the LASI web application is being developed to target the new ASP.NET 5.0 runtime. To setup development for the web app, the LASI.WebApp.xproj project, setup your environment as follows.
 
-The default runtime may be set to x86 and or may be set to use the CoreCLR, neither of which will not work with LASI. 
-To ensure you have the correct defaults, execute the following from your command prompt / terminal:
-```bash
-kvm upgrade -Amd64 -r CLR -p
-```
-Then execute:
-```bash
-kvm list
-```
-One of the lines should look like the following:
-```bash
-  *    1.0.0-beta2 CLR     amd64        C:\Users\Aluan\.kre\packages default
-```
+1. Install [Visual Studio 2015 update 1](https://www.visualstudio.com/en-us/news/vs2015-update1-vs.aspx)
+2. Install [AspNet 5 Developer tools for Visual Studio 2015 Update 1](https://download.microsoft.com/download/B/0/A/B0AEBD7D-6979-4265-B1AC-A0B73618FB22/AspNet5.ENU.RC1_Update1.exe)
+3. Install [MongoDB 3.* x64](https://www.mongodb.org/dr/fastdl.mongodb.org/win32/mongodb-win32-x86_64-2008plus-ssl-3.2.0-signed.msi/download)
+4. Install the [jspm](http://jspm.io/) cli  by running ```npm install -g jspm```
+5. Open a command window in the LASI.WebApp directory and run the following commands
+    * ```npm install --only=dev```
+    * ```jspm install```
