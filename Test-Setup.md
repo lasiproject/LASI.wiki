@@ -1,0 +1,2 @@
+To run the unit tests from Visual Studio set "Default Processor Architecture" to "x64" in the "Test": "Test Settings" menu.
+Test for LASI.WebApp are in the LASI.WebApp.Tests project and will not appear in the Visual Studio Test Explorer. They can be run from the command line with the "dnx test" command [see here](https://github.com/xunit/dnx.xunit).
